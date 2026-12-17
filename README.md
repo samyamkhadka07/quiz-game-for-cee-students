@@ -18,3 +18,7 @@ Then visit http://localhost:8000/cee.html.
 
 ## Current limitations
 There is no package manifest, automated test command, or documented backend service. These are separate page variants; do not assume they share state or that one is the canonical production build until compared.
+
+## Application preview
+
+![CEE Entrance Quiz main interface](docs/images/home-preview.png)
